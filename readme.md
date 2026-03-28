@@ -2,6 +2,15 @@
 
 Proyek ini adalah sistem otomasi berbasis Python dan mikrokontroler (ESP32) untuk mensortir barang menjadi dua kategori: **Logam (Metal)** dan **Non-Logam (Non-Metal)**. Sistem ini menggunakan dua *robotic arm* (lengan robot) yang berkomunikasi melalui *serial port* menggunakan perintah G-Code, serta sebuah ban berjalan (conveyor) yang dilengkapi dengan dua sensor inframerah (IR). Data hasil penyortiran akan dikirimkan secara langsung (real-time) ke **Firebase Realtime Database**.
 
+## 🌐 Website
+[4G-ARMS](https://4garm.gt.tc/)
+
+## 📸 Screenshot
+
+<p align="center">
+  <img src="assets/image.png" width="600"/>
+</p>
+
 ---
 
 ## 🛠 Fitur Utama
